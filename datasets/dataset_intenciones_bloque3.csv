@@ -1,0 +1,161 @@
+﻿texto,intencion
+Hola,saludo
+Buenos días,saludo
+Buenas tardes,saludo
+Buenas noches,saludo
+Qué tal,saludo
+"Hola, buen día",saludo
+"Hola, ¿me pueden ayudar?",saludo
+"Buenas, tengo una consulta",saludo
+"Buen día, servicios escolares",saludo
+"Hola, ¿hay alguien disponible?",saludo
+"Saludos, quisiera hacer una pregunta",saludo
+"Hola, necesito orientación",saludo
+"Buenas tardes, ¿me atienden?",saludo
+"Hola, ¿puedo consultar algo?",saludo
+"Qué onda, buenas tardes",saludo
+"Buen día, ¿está disponible el asistente?",saludo
+"Hola, soy estudiante y tengo una duda",saludo
+"Hola, ¿puedo recibir información?",saludo
+"Buenas noches, tengo una pregunta",saludo
+"Hola, ¿con quién puedo hablar?",saludo
+Adiós,despedida
+Hasta luego,despedida
+Muchas gracias,despedida
+Gracias por la información,despedida
+"Eso es todo, gracias",despedida
+Nos vemos,despedida
+Bye,despedida
+Hasta pronto,despedida
+"Gracias, ya no tengo más dudas",despedida
+"Perfecto, muchas gracias",despedida
+"Me despido, buen día",despedida
+Que tengan buena tarde,despedida
+Gracias por su ayuda,despedida
+"Listo, eso sería todo",despedida
+"Mil gracias, hasta luego",despedida
+"Ya terminé mi consulta, adiós",despedida
+"Gracias, nos vemos después",despedida
+"Excelente, hasta la próxima",despedida
+"No necesito nada más, gracias",despedida
+"Me retiro, gracias por atenderme",despedida
+¿Cómo inicio mi proceso de titulación?,titulacion
+Quiero saber los pasos para titularme,titulacion
+¿Dónde consulto el estado de mi título?,titulacion
+¿Qué documentos necesito para titularme?,titulacion
+¿Cuánto tarda el trámite de titulación?,titulacion
+¿Cómo sé si mi título ya está liberado?,titulacion
+Necesito información sobre mi título profesional,titulacion
+¿Con quién reviso mi trámite de titulación?,titulacion
+¿Cómo puedo dar seguimiento a mi título?,titulacion
+"Terminé la carrera, ¿qué sigue para titularme?",titulacion
+¿Dónde solicito información de mi título electrónico?,titulacion
+¿Debo realizar algún registro para titularme?,titulacion
+Quisiera conocer el proceso de expedición de título,titulacion
+¿Cómo verifico si mi título está disponible?,titulacion
+¿Puedo consultar el avance de mi titulación?,titulacion
+Tengo dudas sobre la entrega de mi título,titulacion
+¿Cuál es el procedimiento de titulación para egresados?,titulacion
+¿Qué hago si aún no recibo mi título?,titulacion
+¿Cómo puedo solicitar orientación para titularme?,titulacion
+Necesito revisar los requisitos de titulación,titulacion
+¿Cómo solicito una transferencia de campus?,transferencia
+Quiero cambiarme al campus Mérida,transferencia
+¿Puedo continuar mis estudios en otro campus?,transferencia
+¿Qué requisitos hay para cambiar de campus?,transferencia
+¿Cómo tramito mi cambio al campus Cancún?,transferencia
+Necesito orientación para transferirme de campus,transferencia
+¿Cuándo puedo solicitar una transferencia?,transferencia
+¿A qué área aviso que cambiaré de campus?,transferencia
+¿Puedo trasladar mi expediente a otra sede?,transferencia
+¿Cómo hago el proceso de transferencia entre campus?,transferencia
+Estudio en Cancún y quiero irme a otro campus,transferencia
+¿Qué pasos debo seguir para moverme de campus?,transferencia
+¿Dónde consulto el estado de mi transferencia?,transferencia
+Quiero solicitar un cambio de sede universitaria,transferencia
+¿Se puede pedir transferencia para el siguiente periodo?,transferencia
+¿Quién autoriza el cambio de campus?,transferencia
+¿Qué documentación piden para una transferencia?,transferencia
+Necesito información sobre traslado entre campus,transferencia
+¿Cómo inicio una solicitud para estudiar en otra sede?,transferencia
+¿Con quién gestiono mi transferencia académica?,transferencia
+¿Cómo puedo cambiar de carrera?,cambio_programa
+Quiero solicitar un cambio de programa académico,cambio_programa
+¿Qué necesito para pasarme a otra licenciatura?,cambio_programa
+¿Dónde tramito el cambio de carrera?,cambio_programa
+¿Puedo cambiar mi programa de estudios?,cambio_programa
+Necesito orientación para cambiar de licenciatura,cambio_programa
+¿Cuáles son los requisitos del cambio de programa?,cambio_programa
+¿Cómo inicio una solicitud de cambio de carrera?,cambio_programa
+¿Es posible cambiarme a otro plan de estudios?,cambio_programa
+Quisiera estudiar una carrera diferente,cambio_programa
+¿Con quién reviso mi cambio de programa?,cambio_programa
+¿Puedo solicitar cambio de carrera para el próximo periodo?,cambio_programa
+¿Cómo se realiza el cambio de licenciatura?,cambio_programa
+Quiero saber si puedo modificar mi programa académico,cambio_programa
+¿Qué pasos debo seguir para cambiar mi carrera?,cambio_programa
+¿Dónde pregunto por una modificación de programa?,cambio_programa
+Necesito saber el procedimiento de cambio de programa,cambio_programa
+¿Cómo doy seguimiento a mi cambio de carrera?,cambio_programa
+Estoy en una licenciatura y quiero pasar a otra,cambio_programa
+¿Quién me orienta sobre el cambio de plan académico?,cambio_programa
+¿Cómo solicito una baja definitiva?,baja_definitiva
+Quiero darme de baja de la universidad,baja_definitiva
+¿Qué documentos piden para una baja definitiva?,baja_definitiva
+Necesito cancelar mis estudios de forma definitiva,baja_definitiva
+¿Dónde puedo tramitar mi baja?,baja_definitiva
+¿Cuál es el procedimiento de baja definitiva?,baja_definitiva
+¿Con quién hablo para dejar de estudiar en Tecmilenio?,baja_definitiva
+Quiero saber los requisitos para darme de baja,baja_definitiva
+¿Cómo inicio el trámite para retirarme de la institución?,baja_definitiva
+¿Puedo solicitar la baja definitiva en línea?,baja_definitiva
+¿Qué pasos debo seguir para mi baja definitiva?,baja_definitiva
+Necesito orientación para cancelar mi inscripción definitivamente,baja_definitiva
+¿Dónde reviso el estatus de mi solicitud de baja?,baja_definitiva
+Quisiera tramitar mi salida definitiva del programa,baja_definitiva
+¿Qué área gestiona las bajas definitivas?,baja_definitiva
+¿Cómo formalizo mi baja de la escuela?,baja_definitiva
+"Ya no continuaré mis estudios, ¿cómo me doy de baja?",baja_definitiva
+¿Qué debo hacer para solicitar mi baja permanente?,baja_definitiva
+¿Cómo obtengo información del proceso de baja definitiva?,baja_definitiva
+Necesito gestionar una baja escolar definitiva,baja_definitiva
+"Perdí mi credencial de estudiante, ¿cómo la repongo?",reposicion_credencial
+¿Dónde solicito una reposición de credencial?,reposicion_credencial
+Necesito una nueva credencial escolar,reposicion_credencial
+¿Qué hago si extravié mi identificación de alumno?,reposicion_credencial
+¿Cuáles son los pasos para reponer mi credencial?,reposicion_credencial
+"Mi credencial está dañada, ¿puedo reemplazarla?",reposicion_credencial
+¿Cómo tramito otra credencial universitaria?,reposicion_credencial
+Quiero solicitar un duplicado de mi credencial de estudiante,reposicion_credencial
+¿Con quién veo la reposición de credencial?,reposicion_credencial
+¿Cuánto tarda la reposición de mi identificación escolar?,reposicion_credencial
+¿Dónde pido otra credencial si la perdí?,reposicion_credencial
+Necesito renovar una credencial rota,reposicion_credencial
+¿Qué requisitos hay para reponer la credencial?,reposicion_credencial
+¿Cómo solicito una nueva identificación de Tecmilenio?,reposicion_credencial
+"Se me perdió mi credencial, ¿qué debo hacer?",reposicion_credencial
+¿Puedo recuperar mi credencial de alumno con una reposición?,reposicion_credencial
+¿Dónde consulto el proceso de reposición de credencial?,reposicion_credencial
+Quiero cambiar mi credencial porque ya no sirve,reposicion_credencial
+¿Cómo pido reemplazo de mi identificación estudiantil?,reposicion_credencial
+¿Qué trámite corresponde si extravié la credencial escolar?,reposicion_credencial
+"Perdí mi marbete, ¿cómo solicito otro?",reposicion_marbete
+¿Dónde tramito la reposición de marbete?,reposicion_marbete
+Necesito un nuevo marbete para mi vehículo,reposicion_marbete
+¿Qué hago si extravié mi marbete de estacionamiento?,reposicion_marbete
+¿Cómo puedo reponer el marbete del auto?,reposicion_marbete
+"Mi marbete está dañado, ¿lo puedo reemplazar?",reposicion_marbete
+¿Qué requisitos piden para la reposición de marbete?,reposicion_marbete
+Quiero solicitar un duplicado de marbete,reposicion_marbete
+¿Con quién gestiono un nuevo marbete?,reposicion_marbete
+¿Cuánto tarda el reemplazo del marbete?,reposicion_marbete
+¿Dónde pido otro marbete para estacionarme?,reposicion_marbete
+"Se rompió mi marbete, necesito uno nuevo",reposicion_marbete
+¿Cómo inicio el trámite para recuperar mi marbete?,reposicion_marbete
+¿Puedo solicitar reposición del distintivo vehicular?,reposicion_marbete
+"Extravié el permiso de estacionamiento, ¿qué hago?",reposicion_marbete
+Necesito cambiar el marbete que uso en el campus,reposicion_marbete
+¿Dónde consulto el procedimiento para reponer marbete?,reposicion_marbete
+¿Cómo consigo otro marbete de acceso vehicular?,reposicion_marbete
+Quisiera reemplazar mi marbete de estacionamiento,reposicion_marbete
+¿Qué debo hacer si ya no tengo mi marbete?,reposicion_marbete

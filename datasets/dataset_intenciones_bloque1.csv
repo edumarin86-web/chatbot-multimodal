@@ -1,0 +1,101 @@
+﻿texto,intencion
+Necesito una constancia de estudios,constancia
+¿Cómo solicito una constancia de estudios?,constancia
+Quiero tramitar una constancia de inscripción,constancia
+¿Dónde puedo pedir una constancia?,constancia
+Me solicitan una constancia para una beca,constancia
+Necesito comprobar que actualmente estoy inscrito,constancia
+¿Pueden darme un comprobante de que soy alumno?,constancia
+¿Cómo obtengo una constancia digital?,constancia
+Quiero una constancia para presentar en mi trabajo,constancia
+¿La constancia de estudios tiene algún costo?,constancia
+¿Cuánto tarda en emitirse una constancia?,constancia
+¿Puedo solicitar mi constancia por correo?,constancia
+Me piden una carta que confirme que estudio aquí,constancia
+¿Dónde descargo mi constancia escolar?,constancia
+Quisiera una constancia con mi matrícula,constancia
+¿Qué requisitos hay para pedir una constancia?,constancia
+¿Se puede emitir una constancia de alumno activo?,constancia
+Necesito acreditar que estoy cursando este semestre,constancia
+¿Me ayudan con una constancia para un trámite externo?,constancia
+Quiero saber cómo obtener un comprobante de estudios,constancia
+Necesito información sobre certificados,certificado
+¿Qué certificados puedo solicitar?,certificado
+Quiero pedir un certificado pero no sé cuál,certificado
+¿Dónde se tramitan los certificados escolares?,certificado
+Tengo dudas sobre los tipos de certificado,certificado
+¿Qué opciones hay para solicitar un certificado?,certificado
+¿A quién pregunto por un certificado académico?,certificado
+Quisiera orientación sobre certificados,certificado
+¿Cómo funciona el trámite de certificados?,certificado
+¿Me pueden explicar los certificados disponibles?,certificado
+"Necesito mi certificado, ¿qué debo hacer primero?",certificado
+¿Cuál certificado me corresponde solicitar?,certificado
+Quiero conocer los requisitos generales para certificados,certificado
+¿Hay distintos certificados según mi situación?,certificado
+¿En qué área dan informes sobre certificados?,certificado
+¿Dónde consulto los trámites de certificados?,certificado
+No sé qué tipo de certificado necesito,certificado
+¿Puedo recibir asesoría para elegir un certificado?,certificado
+¿Cómo inicio una solicitud de certificado?,certificado
+Tengo una pregunta general sobre certificados,certificado
+Necesito un certificado parcial de estudios,certificado_parcial
+¿Cómo tramito mi certificado parcial?,certificado_parcial
+No terminé mis estudios y necesito certificar las materias cursadas,certificado_parcial
+Me cambié de escuela y requiero un certificado parcial,certificado_parcial
+Quiero un documento oficial de las materias que alcancé a cursar,certificado_parcial
+¿Puedo pedir un certificado parcial de preparatoria?,certificado_parcial
+¿Cuánto tarda el certificado parcial?,certificado_parcial
+¿Qué requisitos tiene el certificado parcial?,certificado_parcial
+Necesito acreditar solo una parte de mis estudios,certificado_parcial
+Voy a continuar mis estudios en otra institución y me piden un certificado parcial,certificado_parcial
+¿Cómo solicito la certificación parcial de mis materias?,certificado_parcial
+Me di de baja antes de terminar y necesito un certificado parcial,certificado_parcial
+¿Dónde pago el trámite de certificado parcial?,certificado_parcial
+¿El certificado parcial incluye las materias aprobadas?,certificado_parcial
+Quiero certificar los semestres que cursé sin haber concluido,certificado_parcial
+¿Cuándo puedo recoger mi certificado parcial?,certificado_parcial
+Necesito un certificado parcial para una equivalencia,certificado_parcial
+¿Puedo solicitar un certificado parcial aunque no haya egresado?,certificado_parcial
+¿Dónde reviso el estado de mi certificado parcial?,certificado_parcial
+Quisiera iniciar el trámite de certificación parcial,certificado_parcial
+Ya concluí mis estudios y necesito el certificado de terminación,certificado_terminacion
+¿Cómo solicito mi certificado de terminación?,certificado_terminacion
+Terminé la preparatoria y quiero mi certificado final,certificado_terminacion
+¿Cuándo estará listo mi certificado de estudios concluidos?,certificado_terminacion
+Necesito el certificado que acredita que terminé el programa,certificado_terminacion
+¿Qué requisitos hay para obtener el certificado de terminación?,certificado_terminacion
+"Ya aprobé todas las materias, ¿cómo obtengo mi certificado?",certificado_terminacion
+¿Dónde recojo el certificado de terminación de estudios?,certificado_terminacion
+¿El certificado final se entrega en formato digital?,certificado_terminacion
+Quiero saber cuánto tarda mi certificado de terminación,certificado_terminacion
+Egresé y necesito mi certificado completo,certificado_terminacion
+¿Cómo verifico si ya emitieron mi certificado final?,certificado_terminacion
+Terminé el bachillerato y aún no recibo el certificado,certificado_terminacion
+¿Debo firmar para recibir mi certificado de terminación?,certificado_terminacion
+Necesito acreditar oficialmente que concluí todos los semestres,certificado_terminacion
+¿Cuándo entregan los certificados a quienes terminaron?,certificado_terminacion
+¿Puedo solicitar el certificado final después de egresar?,certificado_terminacion
+¿A qué correo escribo para el certificado de terminación?,certificado_terminacion
+Ya finalicé el plan de estudios y quiero el certificado correspondiente,certificado_terminacion
+¿Cómo doy seguimiento a mi certificado de estudios terminados?,certificado_terminacion
+Perdí mi certificado y necesito otro,duplicado_certificado
+¿Cómo solicito un duplicado de certificado?,duplicado_certificado
+"Se me dañó el certificado original, ¿puedo reponerlo?",duplicado_certificado
+Quiero una segunda copia de mi certificado,duplicado_certificado
+Me robaron mis documentos y necesito reponer el certificado,duplicado_certificado
+¿Cuánto cuesta tramitar un duplicado de certificado?,duplicado_certificado
+¿Qué requisitos piden para reemplazar un certificado extraviado?,duplicado_certificado
+Ya me habían entregado mi certificado pero lo perdí,duplicado_certificado
+¿Dónde puedo pedir la reposición de mi certificado?,duplicado_certificado
+Necesito otro ejemplar de un certificado que ya fue emitido,duplicado_certificado
+Mi certificado se mojó y quedó ilegible,duplicado_certificado
+¿Puedo obtener nuevamente mi certificado de bachillerato?,duplicado_certificado
+¿Cuánto tarda la reexpedición de un certificado?,duplicado_certificado
+Quiero recuperar mi certificado porque se destruyó,duplicado_certificado
+¿Se puede solicitar un duplicado del certificado final?,duplicado_certificado
+¿Debo presentar una denuncia para pedir otro certificado?,duplicado_certificado
+Ya tengo certificado pero necesito reemplazarlo,duplicado_certificado
+¿Cómo doy seguimiento a la solicitud de duplicado?,duplicado_certificado
+Necesito reponer el certificado que recibí hace años,duplicado_certificado
+¿Puedo solicitar una nueva emisión por pérdida del original,duplicado_certificado

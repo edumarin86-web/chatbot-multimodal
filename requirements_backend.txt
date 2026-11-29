@@ -1,0 +1,11 @@
+
+tensorflow==2.21.0
+pandas
+numpy
+scikit-learn
+nltk
+pillow
+matplotlib
+joblib
+flask
+pytesseract==0.3.13

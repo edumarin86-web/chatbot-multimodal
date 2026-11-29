@@ -1,0 +1,33 @@
+
+# Entorno virtual
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos del sistema operativo
+.DS_Store
+
+# Registros de actividad
+logs/
+*.log
+
+# Archivos de respaldo
+*_respaldo*.py
+
+# Documentos externos
+/parcial.jpeg
+
+# Credenciales y configuraciones privadas
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Evidencias locales pendientes de revision
+evidencias/
+
+# Configuracion local del editor
+.vscode/

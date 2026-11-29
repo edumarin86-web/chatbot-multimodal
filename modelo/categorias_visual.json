@@ -1,0 +1,16 @@
+{
+    "arquitectura": "ResNet50",
+    "categorias": [
+        "certificado_parcial",
+        "certificado_terminacion",
+        "constancia_estudios",
+        "historial_academico"
+    ],
+    "tamano_imagen": [
+        224,
+        224
+    ],
+    "canales": 3,
+    "interpolacion": "bilinear",
+    "preprocesamiento_integrado": true
+}
