@@ -259,7 +259,7 @@ def mostrar_respuesta(resultado):
             st.image(
                 str(ruta_imagen),
                 caption="Información del trámite",
-                width=500
+                width="stretch"
             )
 
     documento = resultado.get("documento")
