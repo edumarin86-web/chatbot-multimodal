@@ -255,14 +255,22 @@ el encabezado HTTP X-API-Key.
 Las solicitudes sin una clave válida reciben una respuesta
 HTTP 401 (acceso no autorizado).
 
+
 ## Despliegue
 
-La arquitectura de despliegue contempla Streamlit Community
-Cloud como frontend y un backend local conectado mediante
-Cloudflare Tunnel.
+La aplicación se encuentra desplegada en Streamlit Community
+Cloud, utilizando GitHub como repositorio de código fuente
+y Cloudflare Tunnel para establecer la comunicación segura
+con el backend Flask ejecutado localmente.
+
+### URL pública de la aplicación
+
+https://chatbot-multimodal-tecmilenio.streamlit.app
+
+### Arquitectura de despliegue
 
 ```text
-Usuario
+Usuario (computadora o dispositivo móvil)
    |
 Internet
    |
@@ -274,17 +282,73 @@ Cloudflare Tunnel
    |
 Backend Flask local
    |
-Agente inteligente multimodal
+Agente inteligente híbrido
+   |-- NLP: TF-IDF + SVM
+   |-- Visión computacional: ResNet50
+   |-- Tesseract OCR
+   |-- Reglas de decisión
+   |
+Respuesta e infografía
 ```
 
-La configuración de Streamlit Community Cloud requiere
-las variables API_URL y API_KEY en su apartado de secretos.
+### Configuración del despliegue
 
-La URL del túnel temporal puede cambiar al reiniciarlo.
-El backend local debe permanecer activo para garantizar
-el funcionamiento del servicio durante la demostración.
+El frontend se encuentra vinculado al repositorio GitHub
+y utiliza las siguientes variables en el apartado de secretos
+de Streamlit Community Cloud:
 
-Estado actual: despliegue pendiente de validación.
+- API_URL: dirección HTTPS proporcionada por Cloudflare Tunnel.
+- API_KEY: clave privada de autenticación del backend.
+
+Las credenciales no se encuentran almacenadas en el
+repositorio de código fuente.
+
+### Pruebas funcionales del despliegue
+
+| Prueba | Resultado |
+|--------|-----------|
+| Conectividad con la API REST | Satisfactorio |
+| Rechazo de solicitudes sin API Key | Satisfactorio |
+| Consulta mediante texto | Satisfactorio |
+| Clasificación de imágenes | Satisfactorio |
+| Consulta multimodal | Satisfactorio |
+| Detección de discrepancias entre texto e imagen | Satisfactorio |
+| Presentación de infografías | Satisfactorio |
+| Reinicio de conversación | Satisfactorio |
+| Acceso público sin inicio de sesión | Satisfactorio |
+| Acceso desde un dispositivo con datos móviles | Satisfactorio |
+| Adaptación de infografías a dispositivos móviles | Satisfactorio |
+
+### Disponibilidad del servicio
+
+El despliegue utiliza una arquitectura distribuida en la
+que el frontend se encuentra alojado en la nube y el
+backend se ejecuta en un equipo local.
+
+Para mantener disponible el servicio, el equipo local debe
+permanecer encendido, conectado a internet y con Flask y
+Cloudflare Tunnel en ejecución.
+
+La dirección del túnel temporal puede cambiar al reiniciarlo.
+En ese caso, será necesario actualizar la variable API_URL
+en los secretos de Streamlit Community Cloud.
+
+Como mejora futura, se contempla migrar el backend a una
+infraestructura permanente en la nube para eliminar la
+dependencia del equipo local.
+
+### Estado actual
+
+- Despliegue realizado y validado.
+- Aplicación pública funcional.
+- Acceso remoto comprobado desde una red móvil.
+- Integración multimodal operativa.
+- Versión funcional: 1.0.
+- Fecha de validación: 29 de noviembre de 2026.
+
+La aplicación constituye un prototipo académico y no
+un servicio institucional en producción.
+
 
 ## Seguridad, privacidad y ética
 
